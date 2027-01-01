@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy – Airsoft Machine</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --text: #1f2328;
+      --muted: #59636e;
+      --border: #d1d9e0;
+      --accent: #0969da;
+      --accent-soft: #ddf4ff;
+      --warn-bg: #fff8c5;
+      --warn-border: #d4a72c;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --text: #e6edf3;
+        --muted: #9198a1;
+        --border: #30363d;
+        --accent: #4493f8;
+        --accent-soft: #12263f;
+        --warn-bg: #3b2e00;
+        --warn-border: #9e6a03;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 2rem 1rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.25rem;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    h1 {
+      margin: 0 0 0.35rem 0;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      padding: 0.45rem 0.85rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .lang-switch button.active {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    h2 {
+      margin-top: 1.75rem;
+      margin-bottom: 0.5rem;
+      font-size: 1.2rem;
+    }
+
+    p, ul {
+      margin: 0.5rem 0 0.9rem 0;
+    }
+
+    ul {
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--accent-soft);
+      padding: 0.12rem 0.35rem;
+      border-radius: 4px;
+    }
+
+    .summary-box {
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 0.95rem 1.15rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .placeholder-note {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 8px;
+      padding: 0.85rem 1rem;
+      margin-top: 0.75rem;
+    }
+
+    footer {
+      margin-top: 2.25rem;
+      padding-top: 1.15rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 1.4rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1 id="page-title">Privacy Policy</h1>
+        <p class="meta">
+          <strong>Airsoft Machine</strong> (<code>com.GhigolusStudio.AirsoftMachine</code>) · Ghigolus Games<br>
+          <span id="effective-label">Effective date: January 1, 2027</span>
+        </p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switch">
+        <button type="button" id="btn-en" class="active" onclick="setLang('en')">EN</button>
+        <button type="button" id="btn-it" onclick="setLang('it')">IT</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <section id="lang-en">
+      <div class="summary-box">
+        <strong>In short:</strong> Airsoft Machine does not collect, store on external servers, sell, or share your personal data. There are no ads, no analytics trackers, and no user accounts. Optional in-app purchases are handled directly by Google Play.
+      </div>
+
+      <h2>1. Introduction</h2>
+      <p>
+        This Privacy Policy describes how <strong>Ghigolus Games</strong> ("we", "us", or "our") handles information in connection with the Android application <strong>Airsoft Machine</strong> (package name: <code>com.GhigolusStudio.AirsoftMachine</code>).
+      </p>
+
+      <h2>2. Information We Collect</h2>
+      <p>
+        <strong>We do not collect any personal information.</strong> The app is designed to work offline and does not send personal data, usage analytics, crash reports, or diagnostic telemetry to us or to advertising networks.
+      </p>
+      <ul>
+        <li>No account creation, login, or cloud save is required or used.</li>
+        <li>No advertisements or ad-tracking SDKs are included.</li>
+        <li>No analytics or crash-reporting services are enabled.</li>
+        <li>The app does not request access to your location, camera, microphone, contacts, or personal files.</li>
+        <li>The app does not collect or transmit device identifiers (such as the Advertising ID or hardware device IDs).</li>
+      </ul>
+
+      <h2>3. Local Storage</h2>
+      <p>
+        App settings, preferences, and locally unlocked game modes are stored <strong>exclusively on your device</strong> in the app's private storage area. We cannot access this data.
+      </p>
+
+      <h2>4. In-App Purchases &amp; Third-Party Services</h2>
+      <p>
+        Airsoft Machine offers optional non-consumable in-app purchases to unlock additional game modes. All payment transactions are processed securely by <strong>Google Play Billing</strong> (Google LLC). We do not receive or store your payment card details, billing address, or other financial information.
+      </p>
+      <p>
+        When you make an in-app purchase, Google Play may process certain information (such as transaction history, account details, or device/service diagnostics required to complete and protect the transaction) in accordance with its own policies:
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+        <li><a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener noreferrer">Google Play Terms of Service</a></li>
+      </ul>
+
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <p>
+        Because we do not collect or store personal data on our servers, there is no remote personal data to export or delete. You can remove all locally stored app data at any time by clearing the app's storage in your Android device settings or uninstalling the app. Records of completed purchases are maintained by Google Play under your Google account.
+      </p>
+
+      <h2>6. Security</h2>
+      <p>
+        We minimize privacy risk by avoiding unnecessary data collection and external tracking. In-app purchase communications are encrypted and handled through the official Google Play Store infrastructure.
+      </p>
+
+      <h2>7. Children's Privacy</h2>
+      <p>
+        Airsoft Machine does not knowingly collect personal information from children. Because the app does not include accounts, ads, analytics, or external data collection, no personal data is gathered from any user regardless of age.
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time if the app's features or legal requirements change. Any updates will be published on this page with an updated effective date.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy, you can contact us at:
+      </p>
+      <div class="placeholder-note">
+        <strong>Email:</strong> <a href="mailto:gian.ghigo@gmail.com">gian.ghigo@gmail.com</a><br>
+        <strong>Developer:</strong> Ghigolus Games
+      </div>
+    </section>
+
+    <!-- ITALIANO -->
+    <section id="lang-it" class="hidden" lang="it">
+      <div class="summary-box">
+        <strong>In breve:</strong> Airsoft Machine non raccoglie, non memorizza su server esterni, non vende e non condivide i tuoi dati personali. Non ci sono pubblicità, strumenti di analytics né account utente. Gli acquisti in-app opzionali sono gestiti direttamente da Google Play.
+      </div>
+
+      <h2>1. Introduzione</h2>
+      <p>
+        La presente Informativa sulla Privacy descrive come <strong>Ghigolus Games</strong> ("noi") gestisce le informazioni relative all'applicazione Android <strong>Airsoft Machine</strong> (nome pacchetto: <code>com.GhigolusStudio.AirsoftMachine</code>).
+      </p>
+
+      <h2>2. Informazioni Raccolte</h2>
+      <p>
+        <strong>Non raccogliamo alcun dato personale.</strong> L'applicazione è pensata per funzionare offline e non invia dati personali, statistiche d'uso, report di crash o telemetria diagnostica a noi né a reti pubblicitarie.
+      </p>
+      <ul>
+        <li>Non è richiesta né utilizzata la creazione di account, login o salvataggio cloud.</li>
+        <li>Non sono presenti annunci pubblicitari né SDK di tracciamento pubblicitario.</li>
+        <li>Non sono attivi servizi di analytics o segnalazione automatica dei crash.</li>
+        <li>L'app non richiede accesso a posizione, fotocamera, microfono, contatti o file personali.</li>
+        <li>L'app non raccoglie né trasmette identificativi del dispositivo (come Advertising ID o ID hardware).</li>
+      </ul>
+
+      <h2>3. Archiviazione Locale</h2>
+      <p>
+        Le impostazioni dell'app, le preferenze e lo stato delle modalità di gioco sbloccate sono salvati <strong>esclusivamente in locale sul tuo dispositivo</strong>, nell'area privata dell'app. Non abbiamo accesso a questi dati.
+      </p>
+
+      <h2>4. Acquisti In-App e Servizi di Terze Parti</h2>
+      <p>
+        Airsoft Machine offre acquisti in-app opzionali non consumabili per sbloccare modalità di gioco aggiuntive. Tutte le transazioni vengono elaborate in sicurezza da <strong>Google Play Billing</strong> (Google LLC). Non riceviamo né conserviamo dati di pagamento, numeri di carta o indirizzi di fatturazione.
+      </p>
+      <p>
+        Quando effettui un acquisto in-app, Google Play potrebbe trattare alcune informazioni (come cronologia delle transazioni, dati dell'account o informazioni tecniche necessarie a completare e tutelare la transazione) secondo le proprie informative:
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Norme sulla privacy di Google</a></li>
+        <li><a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener noreferrer">Termini di servizio di Google Play</a></li>
+      </ul>
+
+      <h2>5. Conservazione ed Eliminazione dei Dati</h2>
+      <p>
+        Poiché non raccogliamo né archiviamo dati personali sui nostri server, non esistono dati remoti da esportare o cancellare. Puoi eliminare in qualsiasi momento tutti i dati salvati in locale svuotando i dati dell'app dalle impostazioni Android oppure disinstallando l'applicazione. La cronologia degli acquisti effettuati è gestita da Google Play nel tuo account Google.
+      </p>
+
+      <h2>6. Sicurezza</h2>
+      <p>
+        Riduciamo al minimo qualsiasi rischio per la privacy evitando raccolte dati superflue e tracciamenti esterni. Le comunicazioni relative agli acquisti in-app sono crittografate e gestite tramite l'infrastruttura ufficiale di Google Play Store.
+      </p>
+
+      <h2>7. Privacy dei Minori</h2>
+      <p>
+        Airsoft Machine non raccoglie consapevolmente dati personali da minori. Poiché l'app non include account, pubblicità, analytics o raccolta dati esterna, non vengono raccolte informazioni personali da alcun utente.
+      </p>
+
+      <h2>8. Modifiche alla Presente Informativa</h2>
+      <p>
+        Potremmo aggiornare periodicamente questa Informativa sulla Privacy qualora cambiassero le funzionalità dell'app o gli obblighi normativi. Eventuali modifiche saranno pubblicate su questa pagina con la data di entrata in vigore aggiornata.
+      </p>
+
+      <h2>9. Contatti</h2>
+      <p>
+        Per qualsiasi domanda relativa alla presente Informativa sulla Privacy puoi contattarci a:
+      </p>
+      <div class="placeholder-note">
+        <strong>Email:</strong> <a href="mailto:gian.ghigo@gmail.com">gian.ghigo@gmail.com</a><br>
+        <strong>Sviluppatore:</strong> Ghigolus Games
+      </div>
+    </section>
+
+    <footer>
+      © 2027 Ghigolus Games · Airsoft Machine (<code>com.GhigolusStudio.AirsoftMachine</code>)
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const en = document.getElementById('lang-en');
+      const it = document.getElementById('lang-it');
+      const btnEn = document.getElementById('btn-en');
+      const btnIt = document.getElementById('btn-it');
+      const title = document.getElementById('page-title');
+      const effective = document.getElementById('effective-label');
+
+      if (lang === 'it') {
+        en.classList.add('hidden');
+        it.classList.remove('hidden');
+        btnEn.classList.remove('active');
+        btnIt.classList.add('active');
+        title.textContent = 'Informativa sulla Privacy';
+        effective.textContent = 'Data di entrata in vigore: 1° gennaio 2027';
+        document.documentElement.lang = 'it';
+      } else {
+        it.classList.add('hidden');
+        en.classList.remove('hidden');
+        btnIt.classList.remove('active');
+        btnEn.classList.add('active');
+        title.textContent = 'Privacy Policy';
+        effective.textContent = 'Effective date: January 1, 2027';
+        document.documentElement.lang = 'en';
+      }
+    }
+  </script>
+</body>
+</html>
